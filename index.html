@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新年快乐 - 2026春节庆典</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="main-title">新年快乐</h1>
+            <div class="year">2026</div>
+            <div class="lanterns">
+                <div class="lantern left"></div>
+                <div class="lantern right"></div>
+            </div>
+        </header>
+
+        <main>
+            <section class="greeting">
+                <h2>新春祝福</h2>
+                <p>愿新的一年带给您无尽的快乐、健康和繁荣！</p>
+                <div class="blessings">
+                    <div class="blessing-card">
+                        <h3>身体健康</h3>
+                        <p>龙马精神，身体康健</p>
+                    </div>
+                    <div class="blessing-card">
+                        <h3>事业有成</h3>
+                        <p>步步高升，前程似锦</p>
+                    </div>
+                    <div class="blessing-card">
+                        <h3>家庭幸福</h3>
+                        <p>阖家欢乐，幸福美满</p>
+                    </div>
+                    <div class="blessing-card">
+                        <h3>财源广进</h3>
+                        <p>财源滚滚，富贵有余</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="countdown">
+                <h2>春节倒计时</h2>
+                <div class="countdown-timer">
+                    <div class="time-unit">
+                        <span id="days">00</span>
+                        <p>天</p>
+                    </div>
+                    <div class="time-unit">
+                        <span id="hours">00</span>
+                        <p>时</p>
+                    </div>
+                    <div class="time-unit">
+                        <span id="minutes">00</span>
+                        <p>分</p>
+                    </div>
+                    <div class="time-unit">
+                        <span id="seconds">00</span>
+                        <p>秒</p>
+                    </div>
+                </div>
+                <p class="countdown-text">距离2026年春节还有</p>
+            </section>
+
+            <section class="traditions">
+                <h2>春节传统</h2>
+                <div class="tradition-cards">
+                    <div class="tradition-card">
+                        <div class="tradition-icon">🧧</div>
+                        <h3>发红包</h3>
+                        <p>传递祝福与好运</p>
+                    </div>
+                    <div class="tradition-card">
+                        <div class="tradition-icon">🎆</div>
+                        <h3>放烟花</h3>
+                        <p>辞旧迎新，驱邪避灾</p>
+                    </div>
+                    <div class="tradition-card">
+                        <div class="tradition-icon">🥟</div>
+                        <h3>吃饺子</h3>
+                        <p>团圆美满，招财进宝</p>
+                    </div>
+                    <div class="tradition-card">
+                        <div class="tradition-icon">🏮</div>
+                        <h3>挂灯笼</h3>
+                        <p>红红火火，吉祥如意</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="wishes">
+                <h2>新年愿望</h2>
+                <div class="wish-form">
+                    <input type="text" id="wishInput" placeholder="写下您的新年愿望..." maxlength="50">
+                    <button id="submitWish">许愿</button>
+                </div>
+                <div class="wish-wall" id="wishWall">
+                    <!-- 愿望将动态添加到这里 -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 新年快乐 | 祝您新春愉快，万事如意！</p>
+        </footer>
+    </div>
+
+    <div class="fireworks" id="fireworks"></div>
+    <div class="music-control">
+        <button id="musicToggle">🔊</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
